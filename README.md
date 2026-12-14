@@ -1,6 +1,6 @@
 # Seven
 
-[Play Seven](https://zaidansr.github.io/seven/)
+[Play Seven](https://zaidansr.github.io/seven/) · [Watch the 24-second demo](https://zaidansr.github.io/seven/Seven-demo.mp4)
 
 Make exactly **7** using all eight digits of the date once. Drag or tap the digits in any order. Put digits beside each other to build larger numbers. The game checks your equation automatically.
 
@@ -16,3 +16,4 @@ Daily rankings use only profiles in the same browser and results you manually im
 ## Run locally
 
 Open index.html in a browser. The game runs offline with no build step. Progress is saved in browser storage, so the hosted and downloaded versions have separate histories.
+
