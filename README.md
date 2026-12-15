@@ -6,7 +6,7 @@ Make exactly **7** using all eight digits of the date.
 
 ## Daily
 
-Today's date supplies eight fixed digits in DD/MM/YYYY order. The entire date and its seven operator gaps stay on one line on desktop and mobile.
+Today's date supplies eight fixed digits in DD/MM/YYYY order. The date starts as one continuous number on a single line. Dragging an operator between two digits opens space for the block and animates the digits apart. Removing a block closes the space.
 
 Drag +, minus, multiplication or division into each gap. Every operator is unlimited. Tap an operator to fill the next empty gap, or tap a placed operator to return it. You can also move and replace operators. Any valid equation that makes 7 wins automatically.
 
