@@ -2,15 +2,17 @@
 
 [Play Seven](https://zaidansr.github.io/seven/)
 
-Make exactly **7** using all eight digits once. Drag or tap tiles to build your equation. Answers are checked automatically.
+Make exactly **7** using all eight digits of the date.
 
 ## Daily
 
-Today's date supplies eight separate digits in DD/MM/YYYY format. Each day includes a fixed supply of seven operators. Use every digit and operator once. Digits are locked in date order. Drag operator tiles into the seven slots between them. Tap a placed operator to return it. Keep digits separate, with no parentheses, powers or factorials. Multiplication and division happen before addition and subtraction.
+Today's date supplies eight fixed digits in DD/MM/YYYY order. The entire date and its seven operator gaps stay on one line on desktop and mobile.
 
-The puzzle generator enumerates all 16,384 operator sequences with the digits fixed in date order. It accepts an operator inventory with one mathematical solution class, treating reordered sums and factors, cancelled identical factors and neutral zero terms as equivalent. The page includes 365 verified dates beginning 15 December 2026. Other dates are verified in a background worker before play. If no unique inventory can be verified, the game reports this and offers Infinite mode.
+Drag +, minus, multiplication or division into each gap. Every operator is unlimited. Tap an operator to fill the next empty gap, or tap a placed operator to return it. You can also move and replace operators. Any valid equation that makes 7 wins automatically.
 
-Solve on consecutive days to grow your streak. The first move or hint starts the timer. Undo returns operators to the tray. Resetting and switching modes keep timers running.
+Digits stay separate and fixed. Parentheses, powers and factorials are unavailable in Daily. Multiplication and division happen before addition and subtraction.
+
+Your first move or hint starts the timer. Undo and reset are available. Resetting and switching modes keep timers running. Solve on consecutive days to build a streak.
 
 ## Infinite
 
@@ -18,12 +20,12 @@ Unlimited random puzzles, individual round timers and a personal best without hi
 
 ## Comparing scores
 
-Daily rankings use only profiles in the same browser and results you manually import. Hint-assisted scores are compared separately. The limited-operator Daily uses a new score format and leaderboard, so earlier scores are kept separate. Existing streak history is retained.
+Daily rankings use only profiles in the same browser and results you manually import. Hint-assisted scores are compared separately. Existing progress and streaks are preserved.
 
 ## Run locally
 
-Open index.html in a browser. No build step or external dependencies. Progress is saved in browser storage, so the hosted and downloaded versions have separate histories.
+Open index.html in a browser. No build step or external dependencies. Progress is saved in browser storage, so hosted and downloaded versions have separate histories.
 
 ## Earlier demo
 
-[Watch the original 24-second demo](https://zaidansr.github.io/seven/Seven-demo.mp4). It was recorded before Daily switched to limited operators and separate digits.
+[Watch the original 24-second demo](https://zaidansr.github.io/seven/Seven-demo.mp4). It was recorded before Daily switched to fixed digits and operator slots.
