@@ -1,19 +1,29 @@
 # Seven
 
-[Play Seven](https://zaidansr.github.io/seven/) · [Watch the 24-second demo](https://zaidansr.github.io/seven/Seven-demo.mp4)
+[Play Seven](https://zaidansr.github.io/seven/)
 
-Make exactly **7** using all eight digits of the date once. Drag or tap the digits in any order. Put digits beside each other to build larger numbers. The game checks your equation automatically.
+Make exactly **7** using all eight digits once. Drag or tap tiles to build your equation. Answers are checked automatically.
 
-- **Daily** uses the local date in DD/MM/YYYY format. Solve on consecutive days to build a streak.
-- **Infinite** generates fresh puzzles with a separate timer and personal best.
+## Daily
 
-The timer starts on your first move or hint. Resetting the equation keeps the clock running. Use parentheses, arithmetic, powers and factorials. The keyboard supports * for multiplication, / for division and Backspace to undo.
+Today's date supplies eight separate digits in DD/MM/YYYY format. Each day includes a fixed supply of seven operators. Use every digit and operator once. You can rearrange the tiles. Keep digits separate, with no parentheses, powers or factorials. Multiplication and division happen before addition and subtraction.
+
+The puzzle generator enumerates all distinct digit orders and allowed operator sequences. It accepts an operator inventory with one mathematical solution class, treating reordered sums and factors, cancelled identical factors and neutral zero terms as equivalent. The page includes 48 verified dates beginning 15 December 2026. Other dates are verified in a background worker before play. If no unique inventory can be verified, the game reports this and offers Infinite mode.
+
+Solve on consecutive days to grow your streak. The first move or hint starts the timer. Undo returns operators to the tray. Resetting and switching modes keep timers running.
+
+## Infinite
+
+Unlimited random puzzles, individual round timers and a personal best without hints. Join digits into larger numbers and use parentheses, powers and factorials.
 
 ## Comparing scores
 
-Daily rankings use only profiles in the same browser and results you manually import. Scores with hints are compared separately. Copy a result after solving and paste it into the Daily clock panel on another device.
+Daily rankings use only profiles in the same browser and results you manually import. Hint-assisted scores are compared separately. The limited-operator Daily uses a new score format and leaderboard, so earlier scores are kept separate. Existing streak history is retained.
 
 ## Run locally
 
-Open index.html in a browser. The game runs offline with no build step. Progress is saved in browser storage, so the hosted and downloaded versions have separate histories.
+Open index.html in a browser. No build step or external dependencies. Progress is saved in browser storage, so the hosted and downloaded versions have separate histories.
 
+## Earlier demo
+
+[Watch the original 24-second demo](https://zaidansr.github.io/seven/Seven-demo.mp4). It was recorded before Daily switched to limited operators and separate digits.
