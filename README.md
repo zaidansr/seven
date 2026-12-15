@@ -6,9 +6,9 @@ Make exactly **7** using all eight digits once. Drag or tap tiles to build your 
 
 ## Daily
 
-Today's date supplies eight separate digits in DD/MM/YYYY format. Each day includes a fixed supply of seven operators. Use every digit and operator once. You can rearrange the tiles. Keep digits separate, with no parentheses, powers or factorials. Multiplication and division happen before addition and subtraction.
+Today's date supplies eight separate digits in DD/MM/YYYY format. Each day includes a fixed supply of seven operators. Use every digit and operator once. Digits are locked in date order. Drag operator tiles into the seven slots between them. Tap a placed operator to return it. Keep digits separate, with no parentheses, powers or factorials. Multiplication and division happen before addition and subtraction.
 
-The puzzle generator enumerates all distinct digit orders and allowed operator sequences. It accepts an operator inventory with one mathematical solution class, treating reordered sums and factors, cancelled identical factors and neutral zero terms as equivalent. The page includes 48 verified dates beginning 15 December 2026. Other dates are verified in a background worker before play. If no unique inventory can be verified, the game reports this and offers Infinite mode.
+The puzzle generator enumerates all 16,384 operator sequences with the digits fixed in date order. It accepts an operator inventory with one mathematical solution class, treating reordered sums and factors, cancelled identical factors and neutral zero terms as equivalent. The page includes 365 verified dates beginning 15 December 2026. Other dates are verified in a background worker before play. If no unique inventory can be verified, the game reports this and offers Infinite mode.
 
 Solve on consecutive days to grow your streak. The first move or hint starts the timer. Undo returns operators to the tray. Resetting and switching modes keep timers running.
 
