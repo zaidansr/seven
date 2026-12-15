@@ -16,7 +16,7 @@ Your first move or hint starts the timer. Undo and reset are available. Resettin
 
 ## Infinite
 
-Unlimited random puzzles, individual round timers and a personal best without hints. Join digits into larger numbers and use parentheses, powers and factorials.
+Each round starts with eight random digits in a fixed order. Split the number with the same four operators as Daily. Every round has a verified solution, its own timer and a chance to beat your personal best without hints.
 
 ## Comparing scores
 
@@ -29,3 +29,4 @@ Open index.html in a browser. No build step or external dependencies. Progress i
 ## Earlier demo
 
 [Watch the original 24-second demo](https://zaidansr.github.io/seven/Seven-demo.mp4). It was recorded before Daily switched to fixed digits and operator slots.
+

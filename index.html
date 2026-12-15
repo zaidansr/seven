@@ -219,27 +219,27 @@ footer{margin-top:0;padding-top:3px}#note{margin-top:3px}
 
 .won .tiles,.endless .parts{display:none}
 .tiles{grid-column:2;min-width:0}
-body:not(.endless) #date{font-size:15px;letter-spacing:1px}
-body:not(.endless) #date strong{color:#117665;font-size:18px;letter-spacing:1.4px}
+body #date{font-size:15px;letter-spacing:1px}
+body #date strong{color:#117665;font-size:18px;letter-spacing:1.4px}
 .parts{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin:17px 0 7px;color:#116f63;text-transform:uppercase;font:700 12px/1.2 "Segoe UI",Arial;letter-spacing:1.2px}
 .parts span{grid-column:span 2;display:flex;align-items:center;gap:6px}
 .parts span:last-child{grid-column:span 4}
 .parts span:before,.parts span:after{content:"";height:1px;flex:1;background:#abc9bb}
-body:not(.endless) #digits{margin-top:0}
+body #digits{margin-top:0}
 @media(max-width:600px){
  .parts{gap:1.45vw;font-size:10px;letter-spacing:.7px;margin:12px 0 5px}
  .parts span{gap:3px}
- body:not(.endless) #date{font-size:12px}
- body:not(.endless) #date strong{font-size:15px}
- body:not(.endless):not(.won) h1{font-size:clamp(20px,6.4vw,30px)}
+ body #date{font-size:12px}
+ body #date strong{font-size:15px}
+ body:not(.won) h1{font-size:clamp(20px,6.4vw,30px)}
 }
 @media(max-height:480px) and (orientation:landscape){
  .parts{gap:6px;margin:5px 0 3px;font-size:9px}
- body:not(.endless) #date{font-size:10px;letter-spacing:0;display:block}
- body:not(.endless) #date:before{display:none}
- body:not(.endless) #date strong{display:block;font-size:13px}
- body:not(.endless):not(.won) h1{font-size:17px}
- body:not(.endless) #note:empty{min-height:0}
+ body #date{font-size:10px;letter-spacing:0;display:block}
+ body #date:before{display:none}
+ body #date strong{display:block;font-size:13px}
+ body:not(.won) h1{font-size:17px}
+ body #note:empty{min-height:0}
 }
 
 .logo{display:block;width:auto;height:clamp(110px,17vh,168px);max-width:80%;object-fit:contain;margin:0 auto 22px;user-select:none}
@@ -269,15 +269,15 @@ header{flex-wrap:nowrap;justify-content:space-between}
 }
 
 #supply{font-size:13px;color:#116f63;margin:12px 0 8px;font-weight:650}
-body:not(.endless) #ops{grid-template-columns:repeat(4,1fr)}
-body:not(.endless) #ops button{height:55px;flex-direction:row;gap:8px}
+body #ops{grid-template-columns:repeat(4,1fr)}
+body #ops button{height:55px;flex-direction:row;gap:8px}
 #ops small{font-size:11px;font-weight:600}
 #ops button:disabled{opacity:.4;cursor:default;transform:none}
-.endless #supply,.won #supply{display:none}
-@media(max-width:600px){body:not(.endless) #ops button{height:43px;font-size:22px;gap:5px}#supply{font-size:11px;margin:8px 0 6px}#ops small{font-size:10px}}
+.won #supply{display:none}
+@media(max-width:600px){body #ops button{height:43px;font-size:22px;gap:5px}#supply{font-size:11px;margin:8px 0 6px}#ops small{font-size:10px}}
 @media(max-height:480px) and (orientation:landscape){
  #supply{grid-column:2;margin:3px 0;font-size:10px}
- body:not(.endless) #ops button{height:34px}
+ body #ops button{height:34px}
  .date{grid-row:3/5}h1{grid-row:5}
  .won h1{grid-row:4}
 }
@@ -293,48 +293,48 @@ body:not(.endless) #ops button{height:55px;flex-direction:row;gap:8px}
 .op-slot[data-slot="7"]:before,.op-slot[data-slot="7"]:after{content:"↓";position:absolute;font-size:18px;color:#75988e;top:8px}
 .op-slot[data-slot="7"]:before{left:-32px}
 .op-slot[data-slot="7"]:after{right:-32px}
-.endless #fixedBoard,.won #fixedBoard,body:not(.endless) .tiles{display:none}
-body:not(.endless):not(.won) .screen{height:40px;font-size:22px;margin:0 0 4px;padding:0 15px}
-body:not(.endless):not(.won) .screen #expr{display:none}
+body .tiles{display:none}
+body:not(.won) .screen{height:40px;font-size:22px;margin:0 0 4px;padding:0 15px}
+body:not(.won) .screen #expr{display:none}
 
-body:not(.endless):not(.won) .logo{height:88px;margin-bottom:12px}
-body:not(.endless):not(.won) h1{margin-bottom:16px}
+body:not(.won) .logo{height:88px;margin-bottom:12px}
+body:not(.won) h1{margin-bottom:16px}
 @media(max-width:600px){
  #fixedBoard{gap:6px;margin-bottom:10px}
  .fixed-digit,.op-slot{height:43px;font-size:24px;border-radius:8px}
- body:not(.endless):not(.won) .logo{height:78px;margin-bottom:10px}
- body:not(.endless):not(.won) h1{margin-bottom:14px}
+ body:not(.won) .logo{height:78px;margin-bottom:10px}
+ body:not(.won) h1{margin-bottom:14px}
 }
 @media(max-height:700px) and (orientation:portrait){
- body:not(.endless):not(.won) main{margin-top:5px}
- body:not(.endless):not(.won) .logo{height:54px;margin-bottom:6px}
- body:not(.endless):not(.won) h1{margin:5px 0 10px}
+ body:not(.won) main{margin-top:5px}
+ body:not(.won) .logo{height:54px;margin-bottom:6px}
+ body:not(.won) h1{margin:5px 0 10px}
  .fixed-digit,.op-slot{height:34px;font-size:21px}
  #fixedBoard{gap:4px 5px;margin-bottom:7px}
- body:not(.endless):not(.won) .screen{height:33px}
- body:not(.endless) #ops button{height:35px}
- body:not(.endless) main>.row{margin-top:11px}
- body:not(.endless) main>.row button{height:38px}
- body:not(.endless) #note{margin-top:6px;font-size:11px}
- body:not(.endless) footer{margin-top:4px;padding-top:7px}
+ body:not(.won) .screen{height:33px}
+ body #ops button{height:35px}
+ body main>.row{margin-top:11px}
+ body main>.row button{height:38px}
+ body #note{margin-top:6px;font-size:11px}
+ body footer{margin-top:4px;padding-top:7px}
 }
 @media(max-height:480px) and (orientation:landscape){
- body:not(.endless) main{grid-template-columns:24% 1fr;column-gap:12px;row-gap:0}
- body:not(.endless):not(.won) #fixedBoard{grid-column:2;grid-row:1/4;margin:0 0 5px;gap:3px 5px}
- body:not(.endless):not(.won) .fixed-digit,body:not(.endless):not(.won) .op-slot{height:29px;font-size:18px;border-radius:7px}
+ body main{grid-template-columns:24% 1fr;column-gap:12px;row-gap:0}
+ body:not(.won) #fixedBoard{grid-column:2;grid-row:1/4;margin:0 0 5px;gap:3px 5px}
+ body:not(.won) .fixed-digit,body:not(.won) .op-slot{height:29px;font-size:18px;border-radius:7px}
  .op-slot[data-slot="7"]{width:38px}
  .op-slot[data-slot="7"]:before,.op-slot[data-slot="7"]:after{top:2px}
- body:not(.endless):not(.won) .screen{grid-column:2;grid-row:4;height:27px;font-size:17px}
- body:not(.endless):not(.won) .logo{grid-column:1;grid-row:1/3;height:auto;width:95%}
- body:not(.endless):not(.won) .date{grid-column:1;grid-row:3/5}
- body:not(.endless):not(.won) h1{grid-column:1;grid-row:5/8;font-size:16px;margin:0}
- body:not(.endless) #supply{grid-column:2;grid-row:5;margin:3px 0;font-size:9px}
- body:not(.endless) #ops{grid-column:2;grid-row:6}
- body:not(.endless) #ops button{height:30px;font-size:18px}
- body:not(.endless) main>.row{grid-column:2;grid-row:7;margin-top:6px}
- body:not(.endless) main>.row button{height:29px;font-size:12px}
- body:not(.endless) #note{grid-column:1/-1;grid-row:8;min-height:14px;line-height:14px;font-size:10px;margin:3px 0}
- body:not(.endless) footer{grid-column:1/-1;grid-row:9;padding-top:4px;margin-top:0}
+ body:not(.won) .screen{grid-column:2;grid-row:4;height:27px;font-size:17px}
+ body:not(.won) .logo{grid-column:1;grid-row:1/3;height:auto;width:95%}
+ body:not(.won) .date{grid-column:1;grid-row:3/5}
+ body:not(.won) h1{grid-column:1;grid-row:5/8;font-size:16px;margin:0}
+ body #supply{grid-column:2;grid-row:5;margin:3px 0;font-size:9px}
+ body #ops{grid-column:2;grid-row:6}
+ body #ops button{height:30px;font-size:18px}
+ body main>.row{grid-column:2;grid-row:7;margin-top:6px}
+ body main>.row button{height:29px;font-size:12px}
+ body #note{grid-column:1/-1;grid-row:8;min-height:14px;line-height:14px;font-size:10px;margin:3px 0}
+ body footer{grid-column:1/-1;grid-row:9;padding-top:4px;margin-top:0}
 }
 
 #fixedBoard{grid-template-columns:repeat(15,minmax(0,1fr));gap:4px;margin-bottom:12px}
@@ -349,8 +349,8 @@ body:not(.endless):not(.won) h1{margin-bottom:16px}
 }
 @media(max-width:355px){#fixedBoard{gap:1px}.fixed-digit{font-size:18px}.op-slot{font-size:16px}}
 @media(max-height:480px) and (orientation:landscape){
- body:not(.endless):not(.won) #fixedBoard{grid-row:1/4;gap:2px;align-self:center}
- body:not(.endless):not(.won) .fixed-digit,body:not(.endless):not(.won) .op-slot{height:44px}
+ body:not(.won) #fixedBoard{grid-row:1/4;gap:2px;align-self:center}
+ body:not(.won) .fixed-digit,body:not(.won) .op-slot{height:44px}
  .op-slot[data-slot="7"]{width:auto}
 }
 
@@ -375,10 +375,10 @@ body:not(.endless):not(.won) h1{margin-bottom:16px}
  #fixedBoard .op-slot{font-size:18px}
 }
 @media(max-height:480px) and (orientation:landscape){
- body:not(.endless):not(.won) #fixedBoard{display:flex;gap:0;min-height:54px;padding:5px 0}
- body:not(.endless):not(.won) #fixedBoard .fixed-digit{height:40px;flex-basis:18px;width:18px;font-size:26px}
- body:not(.endless):not(.won) #fixedBoard .op-slot{height:36px;width:0}
- body:not(.endless):not(.won) #fixedBoard .op-slot.filled,body:not(.endless):not(.won) #fixedBoard .op-slot:focus-visible{width:25px}
+ body:not(.won) #fixedBoard{display:flex;gap:0;min-height:54px;padding:5px 0}
+ body:not(.won) #fixedBoard .fixed-digit{height:40px;flex-basis:18px;width:18px;font-size:26px}
+ body:not(.won) #fixedBoard .op-slot{height:36px;width:0}
+ body:not(.won) #fixedBoard .op-slot.filled,body:not(.won) #fixedBoard .op-slot:focus-visible{width:25px}
 }
 
 #fixedBoard .fixed-digit{background:#f5f0e4;border-top:1px solid #d6d2c6;border-bottom:1px solid #d6d2c6}
@@ -391,34 +391,34 @@ body:not(.endless):not(.won) h1{margin-bottom:16px}
  #fixedBoard .op-slot.filled,#fixedBoard .op-slot:focus-visible{width:20px}
 }
 @media(max-height:480px) and (orientation:landscape){
- body:not(.endless):not(.won) #fixedBoard .op-slot.filled,body:not(.endless):not(.won) #fixedBoard .op-slot:focus-visible{width:23px}
+ body:not(.won) #fixedBoard .op-slot.filled,body:not(.won) #fixedBoard .op-slot:focus-visible{width:23px}
 }
 
-body:not(.endless) .screen{display:none}
-body:not(.endless) #fixedBoard{display:flex;grid-column:2;min-width:0;gap:0;align-items:center;margin:6px 0 18px;min-height:88px;--unit:22px}
+body .screen{display:none}
+body #fixedBoard{display:flex;grid-column:2;min-width:0;gap:0;align-items:center;margin:6px 0 18px;min-height:88px;--unit:22px}
 #fixedBoard .inlineTotal{display:flex;gap:.32em;align-items:center;flex:none;white-space:nowrap;color:#d44332;font:750 29px/1.1 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums;padding-left:.35em}
 .inlineTotal:before{content:'=';color:#66777a;font-weight:600}
 .won .inlineTotal output{color:#117665}
-body:not(.endless):not(.won) main #fixedBoard .fixed-digit,body.won main #fixedBoard .fixed-digit{flex:0 0 var(--unit);width:var(--unit);height:clamp(40px,calc(var(--unit)*1.95),60px);font:700 clamp(15px,calc(var(--unit)*1.05),35px)/1 Consolas,monospace;background:#fffefa;border-color:#d9d5ca;box-shadow:0 3px #e6dfd1}
-body:not(.endless):not(.won) main #fixedBoard .op-slot:is(.filled,:focus-visible),body.won main #fixedBoard .op-slot.filled{width:calc(var(--unit) - 4px);margin:0 2px;min-width:0;height:clamp(32px,calc(var(--unit)*1.55),45px);font-size:clamp(14px,calc(var(--unit)*.86),25px);border:0;color:#116f63;background:#e1eee3}
-body:not(.endless) main #fixedBoard .op-slot.over{opacity:1;font-size:0}
-body:not(.endless) main #fixedBoard .op-slot.over:after{right:auto;left:-1px;top:2px;bottom:2px;width:3px}
-body:not(.endless) #supply{color:#51686c;font-size:14px;font-weight:500;margin:0 0 14px}
-body:not(.endless) #ops button{font-size:29px}
-body:not(.endless) #note:empty{display:none}
-body:not(.endless) footer{margin-top:27px}
-body:not(.endless) main{margin-top:clamp(18px,6vh,76px)}
-body:not(.endless):not(.won) .logo{height:clamp(80px,15vh,142px);margin-bottom:22px}
-body:not(.endless).won #fixedBoard{min-height:54px;margin:0}
-@media(max-width:600px){body:not(.endless) main{margin-top:4vh}body:not(.endless) #fixedBoard{margin:0 0 15px;min-height:77px}body:not(.endless) #supply{font-size:13px}body:not(.endless) #ops button{height:50px}}
-@media(max-height:680px){body:not(.endless) main{margin-top:10px}body:not(.endless):not(.won) .logo{height:70px;margin-bottom:12px}body:not(.endless) footer{margin-top:17px}}
+body:not(.won) main #fixedBoard .fixed-digit,body.won main #fixedBoard .fixed-digit{flex:0 0 var(--unit);width:var(--unit);height:clamp(40px,calc(var(--unit)*1.95),60px);font:700 clamp(15px,calc(var(--unit)*1.05),35px)/1 Consolas,monospace;background:#fffefa;border-color:#d9d5ca;box-shadow:0 3px #e6dfd1}
+body:not(.won) main #fixedBoard .op-slot:is(.filled,:focus-visible),body.won main #fixedBoard .op-slot.filled{width:calc(var(--unit) - 4px);margin:0 2px;min-width:0;height:clamp(32px,calc(var(--unit)*1.55),45px);font-size:clamp(14px,calc(var(--unit)*.86),25px);border:0;color:#116f63;background:#e1eee3}
+body main #fixedBoard .op-slot.over{opacity:1;font-size:0}
+body main #fixedBoard .op-slot.over:after{right:auto;left:-1px;top:2px;bottom:2px;width:3px}
+body #supply{color:#51686c;font-size:14px;font-weight:500;margin:0 0 14px}
+body #ops button{font-size:29px}
+body #note:empty{display:none}
+body footer{margin-top:27px}
+body main{margin-top:clamp(18px,6vh,76px)}
+body:not(.won) .logo{height:clamp(80px,15vh,142px);margin-bottom:22px}
+body.won #fixedBoard{min-height:54px;margin:0}
+@media(max-width:600px){body main{margin-top:4vh}body #fixedBoard{margin:0 0 15px;min-height:77px}body #supply{font-size:13px}body #ops button{height:50px}}
+@media(max-height:680px){body main{margin-top:10px}body:not(.won) .logo{height:70px;margin-bottom:12px}body footer{margin-top:17px}}
 @media(max-height:480px) and (orientation:landscape){
-body:not(.endless) main{margin-top:4px}
-body:not(.endless):not(.won) main .logo{height:auto;margin:0}
-body:not(.endless):not(.won) main #fixedBoard{grid-row:1/5;min-height:65px;margin:0}
-body:not(.endless) main #supply{margin:4px 0 7px;font-size:11px}
-body:not(.endless) main #ops button{height:32px;font-size:21px}
-body:not(.endless) footer{margin-top:5px}
+body main{margin-top:4px}
+body:not(.won) main .logo{height:auto;margin:0}
+body:not(.won) main #fixedBoard{grid-row:1/5;min-height:65px;margin:0}
+body main #supply{margin:4px 0 7px;font-size:11px}
+body main #ops button{height:32px;font-size:21px}
+body footer{margin-top:5px}
 }
 </style>
 <header><div class="modes" role="group" aria-label="Game mode">
@@ -447,7 +447,7 @@ body:not(.endless) footer{margin-top:5px}
 'use strict'
 const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,'0')
 const key=d=>[pad(d.getDate()),pad(d.getMonth()+1),d.getFullYear()].join('/')
-const symbols=['+','−','×','÷','(',')','^','!']
+const symbols=['+','−','×','÷']
 let infinite=read('mode','daily')==='infinite',career,loaded=false
 let selectedSlot=null
 let dailyHint=null,rulePending=false,operatorWorker=null
@@ -500,7 +500,7 @@ function fixedBoard(result=$('#inlineAnswer')?.textContent||'?'){
    }
   }else{
    el.className='fixed-digit'+(i===0||tokens[i-1]!==null?' group-start':'')+(i===14||tokens[i+1]!==null?' group-end':'');el.textContent=digits[i/2]
-   el.setAttribute('aria-label','Fixed '+(i/2<2?'day':i/2<4?'month':'year')+' digit '+digits[i/2])
+   el.setAttribute('aria-label',infinite?'Fixed digit '+digits[i/2]:'Fixed '+(i/2<2?'day':i/2<4?'month':'year')+' digit '+digits[i/2])
   }
   el.dataset.cell=i;box.append(el)
  }
@@ -523,7 +523,7 @@ function fixedBoard(result=$('#inlineAnswer')?.textContent||'?'){
   box.style.setProperty('--unit',unit+'px')
  }
  resize()
- if(!boardObserver)boardObserver=new ResizeObserver(()=>{if(!infinite)fitBoard?.()})
+ if(!boardObserver)boardObserver=new ResizeObserver(()=>{fitBoard?.()})
  fitBoard=resize;boardObserver.observe(box)
  if(before.size&&!reduced.matches)for(const el of box.children){
   const old=before.get(el.dataset.cell),now=el.getBoundingClientRect()
@@ -541,7 +541,7 @@ function dailyLegal(){
  return tokens.every((t,i)=>i%2?t===null||['+','−','×','÷'].includes(t):t===i/2)
 }
 function dailyRules(){
- return '<p>Today’s date starts as one number. Digits that stay together form one number, shown inside a box.</p><p>Drag +, −, × or ÷ between digits to split a number into two groups. Add as many operators as you need to make 7. Tap a placed operator to remove it and merge the numbers again.</p><p>Digits stay in their original order. Leading zeros are read as ordinary decimal numbers. Multiplication and division happen before addition and subtraction. Any valid expression that makes 7 wins automatically.</p>'
+ return '<p>'+(infinite?'Eight random digits start as one number.':'Today’s date starts as one number.')+' Digits that stay together form one number, shown inside a box.</p><p>Drag +, −, × or ÷ between digits to split a number into two groups. Add as many operators as you need to make 7. Tap a placed operator to remove it and merge the numbers again.</p><p>Digits stay in their original order. Leading zeros are read as ordinary decimal numbers. Multiplication and division happen before addition and subtraction. Any valid expression that makes 7 wins automatically.</p>'
 }
 async function loadDaily(ds,day){
  operatorWorker?.terminate()
@@ -582,7 +582,7 @@ function updateClock(){
 function begin(){if(!start&&!won)start=Date.now()}
 function newDigits(){
  let ds
- do{ds=Array.from({length:8},()=>Math.floor(Math.random()*10)).join('')}while(ds===digits||!solve(ds))
+ do{ds=Array.from({length:8},()=>Math.floor(Math.random()*10)).join('')}while(ds===digits||Number(ds)===7||!solve(ds))
  return ds
 }
 function setMode(value){
@@ -594,8 +594,8 @@ $('#daily').onclick=()=>setMode(false)
 $('#infinite').onclick=()=>setMode(true)
 function nextRound(){
  if(!infinite)return
- save(personal('free'),{});loaded=false;tick();play('digit',4)
- motion($('#digits'),[{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}])
+ save(personal('fixedRandom'),{});loaded=false;tick();play('digit',4)
+ motion($('#fixedBoard'),[{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}])
 }
 $('#skip').onclick=()=>start&&!won?show('New puzzle?','<p>This will discard your current Infinite puzzle and its timer. Your records will stay saved.</p>','New puzzle',nextRound):nextRound()
 function streaks(){
@@ -738,15 +738,16 @@ function tick(){
   loaded=true;today=key(d);solution=null
   historyDays=read(personal('wins'),[])
   career=read(personal('career'),{count:0,best:0})
-  const state=read(personal(infinite?'free':'fixed'),{})
+  const state=read(personal(infinite?'fixedRandom':'fixed'),{})
   const resume=infinite?!!state.digits:state.day===today
   digits=infinite?(resume?state.digits:newDigits()):today.replaceAll('/','')
   moves=resume?state.moves||[]:[];start=resume?state.start||0:0;finish=resume?state.finish||0:0
-  tokens=resume?state.tokens:infinite?[]:fixedTokens();level=resume?state.level:0;selectedSlot=null
+  tokens=resume?state.tokens:fixedTokens();level=resume?state.level:0;selectedSlot=null
   won=resume&&!!state.won
   dailyHint=null;rulePending=false
+  if(infinite)solution=solve(digits)
 
-  document.body.classList.toggle('endless',infinite)
+  document.body.classList.toggle('endless',infinite);$('#fixedBoard').setAttribute('aria-label',infinite?'Random digits and operators':'Date digits and operators')
   $('#infinite').setAttribute('aria-pressed',infinite)
   $('#daily').setAttribute('aria-pressed',!infinite)
   $('#clock').title=infinite?'Personal records':'Daily leaderboard'
@@ -754,11 +755,11 @@ function tick(){
   $('#date').textContent=infinite?'INFINITE · ROUND '+(career.count+(won?0:1)):d.toLocaleDateString('en-US',{weekday:'long'}).toUpperCase()
   if(!infinite){const stamp=document.createElement('strong');stamp.textContent=today;$('#date').append(stamp)}
   refreshBadge()
-  for(const [id,list] of [['#digits',[...digits]],['#ops',infinite?symbols:['+','−','×','÷']]]){
+  for(const [id,list] of [['#digits',[...digits]],['#ops',symbols]]){
    $(id).replaceChildren()
    list.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.dataset.value=s;if(!infinite&&id==='#digits')b.setAttribute('aria-label',(i<2?'Day':i<4?'Month':'Year')+' digit '+s);b.onclick=()=>add(id==='#digits'?i:s);$(id).append(b)})
   }
-  render();if(won)recap();if(!infinite){$('#supply').textContent='Drag an operator between two digits';loadDaily(digits,today)}
+  render();if(won)recap();$('#supply').textContent='Drag an operator between two digits';if(!infinite)loadDaily(digits,today)
  }
  let t=Math.ceil((tomorrow-d)/1000)
  updateClock()
@@ -808,24 +809,26 @@ function evaluate(s){
  if(i!==s.length)fail('Check your parentheses and operators.')
  return b===1n?String(a):a+'/'+b
 }
+// Walk the digits in order. Accumulate signed terms and products as fractions.
 function solve(ds){
- for(const factorial of [false,true]){
- const dp=Array.from({length:256},()=>new Map())
- for(let m=0;m<255;m++)for(let i=0;i<8;i++){
-  if(m&(1<<i))continue
-  const next=dp[m|(1<<i)],n=+ds[i]
-  const put=(v,e)=>{if(Number.isInteger(v)&&v>=0&&v<=60&&!next.has(v))next.set(v,e)}
-  function step(x,t){
-   if(!m)put(x,t)
-   for(const [v,e] of dp[m]){
-    put(v+x,e+'+'+t);put(v-x,e+'−'+t)
-    put(v*x,'('+e+')×'+t);if(x)put(v/x,'('+e+')÷'+t)
-   }
+ function visit(i,a,b,n,d,e){
+  if(i===8)return a*d+n*b===7*b*d?e:null
+  for(let j=i+1;j<=8;j++){
+   const chunk=ds.slice(i,j),x=Number(chunk)
+   const sum=a*d+n*b,den=b*d
+   const hit=visit(j,sum,den,x,1,e+'+'+chunk)||
+    visit(j,sum,den,-x,1,e+'−'+chunk)||
+    visit(j,a,b,n*x,d,e+'×'+chunk)||
+    (x&&visit(j,a,b,n,d*x,e+'÷'+chunk))
+   if(hit)return hit
   }
-  step(n,String(n));if(factorial&&n===0)step(1,'0!')
+  return null
  }
- if(dp[255].has(7))return dp[255].get(7)
+ for(let j=1;j<8;j++){
+  const first=ds.slice(0,j),answer=visit(j,0,1,Number(first),1,first)
+  if(answer)return answer
  }
+ return null
 }
 const expression=()=>tokens.map(t=>typeof t==='number'?digits[t]:t===null?'':t).join('')
 function note(s,good=false){if(s&&!good){play("error");motion($(".screen"),[{transform:"translateX(-5px)"},{transform:"translateX(5px)"},{transform:"none"}],220)}$('#note').textContent=s;$('#note').className=good?'good':''}
@@ -834,15 +837,15 @@ function render(){
  let s=expression(),v='?'
  let error=''
  try{v=evaluate(s)}catch(e){error=e.message}
- const full=infinite?tokens.filter(t=>typeof t==='number').length===8:true
- const legal=infinite||dailyLegal()
+ const full=true
+ const legal=dailyLegal()
  const solved=full&&legal&&v==='7'
- if(!infinite){if(!legal)v='?';fixedBoard(v)}
+ if(!legal)v='?';fixedBoard(v)
  if(solved&&!won&&!modal.open)completePuzzle()
  $('#expr').replaceChildren(...tokens.map((t,i)=>{let el=document.createElement('span');const glyph=document.createElement('i');glyph.textContent=s[i];el.append(glyph);return el}));
  $('#value').textContent=v.length>9?'…':v;$('#value').title=v;$('#expr').scrollLeft=9999
  Array.from($('#digits').children).forEach((b,i)=>b.disabled=tokens.includes(i)||rulePending)
- if(!infinite)Array.from($('#ops').children).forEach((b,i)=>{
+ Array.from($('#ops').children).forEach((b,i)=>{
   const op=['+','−','×','÷'][i]
   b.disabled=rulePending||won
   b.textContent=op
@@ -852,33 +855,19 @@ function render(){
  const title=won?'You made seven!':infinite?'Use all 8 digits to make <b>7</b>':'Use today’s date to make <b>7</b>'
  if($('h1').innerHTML!==title)$('h1').innerHTML=title
  $('#recap').hidden=!won
- const message=!infinite&&!error?'':rulePending?'Preparing today’s puzzle…':!infinite&&full&&!legal?'Fill each gap with an operator.':solved?'Solved! Your first time is saved.':full?(error||'Keep going — the target is 7.'):(v==='7'?'Use all eight digits to finish.':'')
+ const message=!error?'':rulePending?'Preparing today’s puzzle…':!infinite&&full&&!legal?'Fill each gap with an operator.':solved?'Solved! Your first time is saved.':full?(error||'Keep going — the target is 7.'):(v==='7'?'Use all eight digits to finish.':'')
  $('#note').textContent=message
  $('#note').className=solved?'good':''
- save(personal(infinite?'free':'fixed'),{day:today,tokens,level,start,finish,digits,won,moves});updateClock()
+ save(personal(infinite?'fixedRandom':'fixed'),{day:today,tokens,level,start,finish,digits,won,moves});updateClock()
 }
 function change(next,i,kind){
  begin();moves.push(tokens);if(moves.length>100)moves.shift()
  tokens=next;render();if(modal.open)return
  play(kind,typeof tokens[i]==='number'?tokens[i]:0)
- if(!infinite)return
- const item=$('#expr').children[i]
- if(item&&i<tokens.length-1)item.scrollIntoView({block:'nearest',inline:'nearest'})
- motion(item?.firstChild,[{transform:'translateY(12px) scale(.6)',opacity:.2},{transform:'translateY(-3px) scale(1.17)',opacity:1},{transform:'none'}],240)
-
 }
-function add(t,i=tokens.length){
- if(!infinite){if(typeof t==='string')placeOperator(t);return}
- if(won||rulePending||typeof t==='number'&&tokens.includes(t))return
-
- let parts=[t]
- const s=expression().slice(0,i)
- if(infinite&&i===tokens.length&&((typeof t==='number'&&/[)!]$/.test(s))||(t==='('&&/[0-9)!]$/.test(s))))parts.unshift('×')
- if(tokens.length+parts.length>60)return note('Keep the equation within 60 characters.')
- change([...tokens.slice(0,i),...parts,...tokens.slice(i)],i+parts.length-1,typeof t==='number'?'digit':'op')
-}
-$('#undo').onclick=()=>{if(won||rulePending)return;if(!infinite){if(!moves.length)return;tokens=moves.pop();render();play('undo');return}if(!moves.length&&!tokens.length)return;tokens=moves.pop()||tokens.slice(0,-1);render();if(!modal.open)play('undo')}
-$('#reset').onclick=()=>{if(won||rulePending)return;if(!infinite){if(tokens.every(t=>typeof t==='number'||t===null))return;selectedSlot=null;slotChange(fixedTokens(),-1,'reset');return}if(!tokens.length)return;change([],-1,'reset')}
+function add(t){if(typeof t==='string')placeOperator(t)}
+$('#undo').onclick=()=>{if(won||rulePending||!moves.length)return;tokens=moves.pop();render();play('undo')}
+$('#reset').onclick=()=>{if(won||rulePending||tokens.every(t=>typeof t==='number'||t===null))return;selectedSlot=null;slotChange(fixedTokens(),-1,'reset')}
 let drag=null,skipClick=false,frame=0
 document.addEventListener('click',e=>{
  if(skipClick&&e.detail&&e.target.closest('.keys,.screen,#fixedBoard')){e.preventDefault();e.stopImmediatePropagation();skipClick=false}
@@ -886,7 +875,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('pointerdown',e=>{
  if(won||rulePending||drag||!e.isPrimary||e.button!==0)return
  skipClick=false
- const el=e.target.closest(infinite?'.keys button:enabled,#expr span':'#ops button:enabled,.op-slot.filled:enabled')
+ const el=e.target.closest('#ops button:enabled,.op-slot.filled:enabled')
  if(!el)return
  const idx=[...el.parentNode.children].indexOf(el)
  drag={el,id:e.pointerId,x:e.clientX,y:e.clientY,from:el.dataset.slot?Number(el.dataset.slot):el.matches('span')?idx:-1,t:el.dataset.slot?tokens[Number(el.dataset.slot)]:el.closest('#digits')?idx:el.closest('#ops')?el.dataset.value:el.textContent,day:today}
@@ -900,7 +889,7 @@ function position(e){
  document.body.append(d.ghost);d.el.style.opacity='.35'
  }
  d.ghost.style.transform='translate3d('+(x-27)+'px,'+(y-35)+'px,0) rotate(-7deg)'
- if(!infinite){
+ {
   document.querySelectorAll('.op-slot.over').forEach(el=>el.classList.remove('over'))
   const board=$('#fixedBoard'),area=board.getBoundingClientRect()
   d.inside=x>=area.left&&x<=area.right&&y>=area.top-15&&y<=area.bottom+15
@@ -918,18 +907,6 @@ function position(e){
   }
   d.returning=!!document.elementFromPoint(x,y)?.closest('#ops');return
  }
- d.inside=x>=box.left&&x<=box.right&&y>=box.top-10&&y<=box.bottom+10
- screen.classList.toggle('over',d.inside)
- marker.hidden=!d.inside
- if(!d.inside)return
- const rect=expr.getBoundingClientRect()
- if(x<rect.left+16)expr.scrollLeft-=12
- if(x>rect.right-16)expr.scrollLeft+=12
- const bounds=[...expr.children].map(el=>el.getBoundingClientRect())
- d.index=bounds.findIndex(r=>x<r.left+r.width/2)
- if(d.index<0)d.index=bounds.length
- const left=bounds[d.index]?.left??bounds.at(-1)?.right??rect.left
- marker.style.left=Math.min(rect.right,Math.max(rect.left,left))-box.left+'px'
 }
 document.addEventListener('pointermove',e=>{
  if(drag?.id!==e.pointerId)return
@@ -945,7 +922,7 @@ function endDrag(e){
  d.ghost.remove();d.el.style.opacity='';$('#marker').hidden=true;$('.screen').classList.remove('over')
  skipClick=true
  document.querySelectorAll('.op-slot.over').forEach(el=>el.classList.remove('over'))
- if(!infinite){
+ {
   if(e.type!=='pointerup'||today!==d.day)return
   if(d.inside){
    if(d.from<0)placeOperator(d.t,d.index)
@@ -953,12 +930,6 @@ function endDrag(e){
   }else if(d.returning&&d.from>=0){const next=tokens.slice();next[d.from]=null;slotChange(next,d.from,'undo')}
   return
  }
- if(e.type!=='pointerup'||!d.inside||today!==d.day)return
- if(d.from<0)return add(d.t,d.index)
- const i=d.index-(d.from<d.index?1:0)
- if(i===d.from)return
- const next=tokens.slice(),[t]=next.splice(d.from,1)
- next.splice(i,0,t);change(next,i,typeof t==='number'?'digit':'op')
 }
 for(const event of ['pointerup','pointercancel','lostpointercapture'])document.addEventListener(event,endDrag)
 
@@ -969,10 +940,10 @@ function show(title,html,label='Got it',action=()=>modal.close()){
  if(!modal.open)modal.showModal();modal.scrollTop=0
 }
 $('.close').onclick=()=>modal.close()
-$('#help').onclick=()=>show('How to play',(infinite?'<p>Use all eight digits in any order to make 7. Join digits to form larger numbers. Parentheses, powers and factorials are available.</p>':dailyRules())+'<p>Tap or drag tiles to build your equation. Use * for ×, / for ÷ and Backspace to undo.</p><p>Your first move or hint starts the timer. Resets and mode switches keep it running. The game checks your answer automatically.</p>')
+$('#help').onclick=()=>show('How to play',dailyRules()+'<p>Tap or drag tiles to build your equation. Use * for ×, / for ÷ and Backspace to undo.</p><p>Your first move or hint starts the timer. Resets and mode switches keep it running. The game checks your answer automatically.</p>')
 $('#hint').onclick=()=>{
  if(rulePending)return
- begin();play('hint');solution??=infinite?solve(digits):dailyHint.answer
+ begin();play('hint');solution??=dailyHint?.answer||solve(digits)
  if(!solution)return note(infinite?'Try grouping digits to make 1, 2 and 4.':'Try addition and subtraction first, then multiplication and division.')
  level=Math.max(1,level);render()
  let count=0,j=0
@@ -1011,11 +982,7 @@ document.addEventListener('keydown',e=>{
  if(won||modal.open||drag||e.ctrlKey||e.altKey||e.metaKey)return
  const k=e.key,t=({'-':'−','*':'×','/':'÷','x':'×'})[k]||k
 
- if(!infinite&&/^\d$/.test(k))return
- if(/^\d$/.test(k)){
- let i=[...digits].findIndex((s,i)=>s===k&&!tokens.includes(i))
- if(i>=0)add(i);else note('No unused '+k+' tiles.')
- }else if(symbols.includes(t))add(t)
+ if(symbols.includes(t))add(t)
  else if(k==='Backspace')$('#undo').click()
  else return
  e.preventDefault()
