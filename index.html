@@ -380,6 +380,19 @@ body:not(.endless):not(.won) h1{margin-bottom:16px}
  body:not(.endless):not(.won) #fixedBoard .op-slot{height:36px;width:0}
  body:not(.endless):not(.won) #fixedBoard .op-slot.filled,body:not(.endless):not(.won) #fixedBoard .op-slot:focus-visible{width:25px}
 }
+
+#fixedBoard .fixed-digit{background:#f5f0e4;border-top:1px solid #d6d2c6;border-bottom:1px solid #d6d2c6}
+#fixedBoard .fixed-digit.group-start{border-left:1px solid #d6d2c6;border-top-left-radius:8px;border-bottom-left-radius:8px}
+#fixedBoard .fixed-digit.group-end{border-right:1px solid #d6d2c6;border-top-right-radius:8px;border-bottom-right-radius:8px}
+#fixedBoard .op-slot.filled,#fixedBoard .op-slot:focus-visible{margin:0 1px;width:34px}
+@media(max-width:600px){#fixedBoard .op-slot.filled,#fixedBoard .op-slot:focus-visible{width:25px}}
+@media(max-width:355px){
+ #fixedBoard .fixed-digit{flex-basis:17px;width:17px;font-size:24px}
+ #fixedBoard .op-slot.filled,#fixedBoard .op-slot:focus-visible{width:20px}
+}
+@media(max-height:480px) and (orientation:landscape){
+ body:not(.endless):not(.won) #fixedBoard .op-slot.filled,body:not(.endless):not(.won) #fixedBoard .op-slot:focus-visible{width:23px}
+}
 </style>
 <header><div class="modes" role="group" aria-label="Game mode">
 <button id="daily"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4m-7 8 2 2 4-4"/></svg>Daily</button>
@@ -394,7 +407,7 @@ body:not(.endless):not(.won) h1{margin-bottom:16px}
 <div class="date" id="date"></div>
 <h1>Use all 8 digits to make <b>7</b></h1>
 <div id="fixedBoard" role="group" aria-label="Today’s fixed digits and operator slots"></div><div class="screen"><div id="expr"></div><i id="marker" hidden></i><div id="value" aria-live="polite">?</div></div>
-<div id="recap" hidden></div><div class="tiles"><div class="parts" aria-hidden="true"><span>Day</span><span>Month</span><span>Year</span></div><div id="digits" class="keys"></div></div><p id="supply">Drag operators between the digits · Reuse any operator</p><div class="keys" id="ops"></div>
+<div id="recap" hidden></div><div class="tiles"><div class="parts" aria-hidden="true"><span>Day</span><span>Month</span><span>Year</span></div><div id="digits" class="keys"></div></div><p id="supply">Split the date with operators to make 7</p><div class="keys" id="ops"></div>
 <div class="row">
 <button class="secondary" id="undo"><svg viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M3 11h11q7 0 7 8"/></svg>Undo</button>
 <button class="secondary" id="reset"><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/></svg>Reset</button>
@@ -458,7 +471,7 @@ function fixedBoard(){
     }
    }
   }else{
-   el.className='fixed-digit';el.textContent=digits[i/2]
+   el.className='fixed-digit'+(i===0||tokens[i-1]!==null?' group-start':'')+(i===14||tokens[i+1]!==null?' group-end':'');el.textContent=digits[i/2]
    el.setAttribute('aria-label','Fixed '+(i/2<2?'day':i/2<4?'month':'year')+' digit '+digits[i/2])
   }
   el.dataset.cell=i;box.append(el)
@@ -475,11 +488,11 @@ function fixedBoard(){
 
 function dailyLegal(){
  if(tokens.length!==15)return false
- for(let i=0;i<15;i++)if(i%2?typeof tokens[i]!=='string':tokens[i]!==i/2)return false
- return tokens.every((t,i)=>i%2?['+','−','×','÷'].includes(t):t===i/2)
+ for(let i=0;i<15;i++)if(i%2?tokens[i]!==null&&typeof tokens[i]!=='string':tokens[i]!==i/2)return false
+ return tokens.every((t,i)=>i%2?t===null||['+','−','×','÷'].includes(t):t===i/2)
 }
 function dailyRules(){
- return '<p>Daily uses eight fixed digits from today’s date. Fill the seven gaps to make 7. You can reuse +, −, × and ÷ as often as you like.</p><p>The digits stay in date order. Drag an operator between any two digits to open a gap. Fill all seven gaps to make 7. Tap an operator to fill a slot, or tap a placed operator to return it. No joining digits, parentheses, powers or factorials in Daily. Multiplication and division happen first.</p><p>Any valid equation that makes 7 wins.</p>'
+ return '<p>Today’s date starts as one number. Digits that stay together form one number, shown inside a box.</p><p>Drag +, −, × or ÷ between digits to split a number into two groups. Add as many operators as you need to make 7. Tap a placed operator to remove it and merge the numbers again.</p><p>Digits stay in their original order. Leading zeros are read as ordinary decimal numbers. Multiplication and division happen before addition and subtraction. Any valid expression that makes 7 wins automatically.</p>'
 }
 async function loadDaily(ds,day){
  operatorWorker?.terminate()
@@ -500,12 +513,12 @@ async function loadDaily(ds,day){
   if(!same())return
   if(!puzzle){rulePending=false;return}
   dailyHint=puzzle;rulePending=false;solution=puzzle.answer
-  $('#supply').textContent='Drag operators between the digits · Reuse any operator'
+  $('#supply').textContent='Split the date with operators to make 7'
   render()
  }catch(e){
   if(same()){
    rulePending=false
-   $('#supply').textContent='Drag operators between the digits · Reuse any operator'
+   $('#supply').textContent='Split the date with operators to make 7'
    $('#note').textContent='Hints are unavailable right now. You can keep playing.'
   }
  }
@@ -696,7 +709,7 @@ function tick(){
    $(id).replaceChildren()
    list.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.dataset.value=s;if(!infinite&&id==='#digits')b.setAttribute('aria-label',(i<2?'Day':i<4?'Month':'Year')+' digit '+s);b.onclick=()=>add(id==='#digits'?i:s);$(id).append(b)})
   }
-  render();if(won)recap();if(!infinite){$('#supply').textContent='Drag operators between the digits · Reuse any operator';loadDaily(digits,today)}
+  render();if(won)recap();if(!infinite){$('#supply').textContent='Split the date with operators to make 7';loadDaily(digits,today)}
  }
  let t=Math.ceil((tomorrow-d)/1000)
  updateClock()
@@ -765,14 +778,14 @@ function solve(ds){
  if(dp[255].has(7))return dp[255].get(7)
  }
 }
-const expression=()=>tokens.map(t=>typeof t==='number'?digits[t]:t===null?'□':t).join('')
+const expression=()=>tokens.map(t=>typeof t==='number'?digits[t]:t===null?'':t).join('')
 function note(s,good=false){if(s&&!good){play("error");motion($(".screen"),[{transform:"translateX(-5px)"},{transform:"translateX(5px)"},{transform:"none"}],220)}$('#note').textContent=s;$('#note').className=good?'good':''}
 function render(){
  if(!infinite)fixedBoard()
  let s=expression(),v='?'
  let error=''
  try{v=evaluate(s)}catch(e){error=e.message}
- const full=infinite?tokens.filter(t=>typeof t==='number').length===8:!tokens.includes(null)
+ const full=infinite?tokens.filter(t=>typeof t==='number').length===8:true
  const legal=infinite||dailyLegal()
  const solved=full&&legal&&v==='7'
  if(!infinite&&!legal)v='?'

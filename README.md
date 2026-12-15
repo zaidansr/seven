@@ -6,11 +6,11 @@ Make exactly **7** using all eight digits of the date.
 
 ## Daily
 
-Today's date supplies eight fixed digits in DD/MM/YYYY order. The date starts as one continuous number on a single line. Dragging an operator between two digits opens space for the block and animates the digits apart. Removing a block closes the space.
+Today's date supplies eight digits in fixed DD/MM/YYYY order. Adjacent digits form a single decimal number. The date starts as one continuous number on a single line. Dragging an operator between two digits opens space for the block and animates the digits apart. Removing a block closes the space.
 
-Drag +, minus, multiplication or division into each gap. Every operator is unlimited. Tap an operator to fill the next empty gap, or tap a placed operator to return it. You can also move and replace operators. Any valid equation that makes 7 wins automatically.
+Drag +, minus, multiplication or division between digits to split the date into numbers. Use as many operators as you need. Every operator is unlimited. Tap an operator to fill the next empty gap, or tap a placed operator to return it. You can also move and replace operators. Any valid equation that makes 7 wins automatically.
 
-Digits stay separate and fixed. Parentheses, powers and factorials are unavailable in Daily. Multiplication and division happen before addition and subtraction.
+Number groups appear inside boxes. Removing an operator merges adjacent groups again. Digit order stays fixed. Leading zeros are interpreted as decimal numbers. Parentheses, powers and factorials are unavailable in Daily. Multiplication and division happen before addition and subtraction.
 
 Your first move or hint starts the timer. Undo and reset are available. Resetting and switching modes keep timers running. Solve on consecutive days to build a streak.
 
